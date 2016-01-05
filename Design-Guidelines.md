@@ -1,0 +1,9 @@
+- Menu bar should be on the top, look exactly like the PDF Annah has provided
+- Sub-menus should be dynamic -> shown when the mouse is hovered on them
+- Menu items should be capitalized 
+- All the text should be in black
+- Links should be black - underlined with a thin line
+- Hovering on the menu item turns the text red
+- There should not be any boxes anywhere
+- Separator lines should be a thin black line
+- Breadcrumbs can be similar to the template that Subir has. No boxes should be around the breadcrumb
