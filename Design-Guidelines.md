@@ -1,7 +1,7 @@
 - The Helvetica font is used throughout the design
 - The only colors used in the whole design should be black, gray, or red (not blue, etc)
 - All the text should be in black
-- Links should be black - underlined with a thin line
+- Links should be black - underlined with a thin black line
 - Menu bar should be on the top, look exactly like the PDF Annah has provided
 - Sub-menus should be dynamic, made visible when the mouse is hovered on them
 - Menu items should be capitalized 
