@@ -1,9 +1,13 @@
-- Menu bar should be on the top, look exactly like the PDF Annah has provided
-- Sub-menus should be dynamic -> shown when the mouse is hovered on them
-- Menu items should be capitalized 
+- The Helvetica font is used throughout the design
+- The only colors used in the whole design should be black, gray, or red (not blue, etc)
 - All the text should be in black
 - Links should be black - underlined with a thin line
+- Menu bar should be on the top, look exactly like the PDF Annah has provided
+- Sub-menus should be dynamic, made visible when the mouse is hovered on them
+- Menu items should be capitalized 
 - Hovering on the menu item turns the text red
 - There should not be any boxes anywhere
 - Separator lines should be a thin black line
 - Breadcrumbs can be similar to the template that Subir has. No boxes should be around the breadcrumb
+- In pages with a single text column, the paragraph should be aligned with the browse menu item (e.g., the About page)
+- In pages with two text columns, the first paragraph should be aligned with the logo/title, and the second paragraph should be aligned with the browse menu item (e.g., the Help page)
