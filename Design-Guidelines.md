@@ -11,3 +11,5 @@
 - Breadcrumbs can be similar to the template that Subir has. No boxes should be around the breadcrumb
 - In pages with a single text column, the paragraph should be aligned with the browse menu item (e.g., the About page)
 - In pages with two text columns, the first paragraph should be aligned with the logo/title, and the second paragraph should be aligned with the browse menu item (e.g., the Help page)
+
+- Any feature that is not working or is not implemented yet should not be shown.
